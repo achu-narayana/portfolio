@@ -1,4 +1,4 @@
-# Archana Narayana — Portfolio
+# Archana— Portfolio
 
 A minimalist, production-ready personal portfolio built with **Next.js 14 (App Router)**, **Tailwind CSS**, **Framer Motion**, and **next-themes**.
 
@@ -128,4 +128,4 @@ Strict TypeScript is enabled. All components are fully typed.
 
 ---
 
-Built with ❤️ by Archana Narayana · Hyderabad, IN
+
